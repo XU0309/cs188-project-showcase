@@ -1,0 +1,13 @@
+layout,algorithm,solved,actions,path_cost,expanded_nodes,median_ms,min_ms,max_ms
+tinyMaze,dfs,True,10,10,15,0.127,0.121,0.142
+tinyMaze,bfs,True,8,8,15,0.112,0.112,0.116
+tinyMaze,ucs,True,8,8,15,0.135,0.133,0.145
+tinyMaze,astar,True,8,8,14,0.136,0.136,0.147
+mediumMaze,dfs,True,130,130,146,1.171,1.101,1.231
+mediumMaze,bfs,True,68,68,269,2.049,1.735,2.259
+mediumMaze,ucs,True,68,68,269,2.246,2.226,2.33
+mediumMaze,astar,True,68,68,221,1.909,1.9,1.929
+bigMaze,dfs,True,210,210,390,3.208,3.14,3.415
+bigMaze,bfs,True,210,210,620,4.245,4.241,4.581
+bigMaze,ucs,True,210,210,620,5.191,5.184,6.546
+bigMaze,astar,True,210,210,549,4.883,4.851,4.918

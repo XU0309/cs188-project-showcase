@@ -1,0 +1,5 @@
+depth,expected_value,actual_value,command
+1,9.0,9.0,MinimaxAgent(depth=1)._value(initial_state,0,0)
+2,8.0,8.0,MinimaxAgent(depth=2)._value(initial_state,0,0)
+3,7.0,7.0,MinimaxAgent(depth=3)._value(initial_state,0,0)
+4,-492.0,-492.0,MinimaxAgent(depth=4)._value(initial_state,0,0)

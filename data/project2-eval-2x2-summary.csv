@@ -1,0 +1,5 @@
+search,eval,games,avg_score,wins,min_score,max_score,condition
+Minimax,better,10,1138.4,10,970,1352,smallClassic depth2 k1 seed-fixed
+Minimax,scoreEvaluationFunction,10,-235.4,4,-1174,930,smallClassic depth2 k1 seed-fixed
+Expectimax,better,10,949.7,8,65,1352,smallClassic depth2 k1 seed-fixed
+Expectimax,scoreEvaluationFunction,10,-374.8,5,-1362,762,smallClassic depth2 k1 seed-fixed
