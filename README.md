@@ -15,7 +15,7 @@
 
 这是我在导师指导下完成的 UC Berkeley CS188（人工智能）项目实践。Pacman 框架、autograder 和测试用例来自课程；我负责算法实现、独立测试、性能实验、报告和文档。
 
-Project 1 的重点是状态空间搜索：在迷宫/吃豆场景中比较不同搜索策略的路径代价、扩展节点数和运行时间。Project 2 的重点是多智能体对抗与随机决策：在幽灵参与的 Pacman 环境中实现 Minimax、Alpha-Beta 剪枝、Expectimax 及评价函数。
+Project 1 的重点是状态空间搜索：在迷宫/吃豆场景中比较不同搜索策略的路径代价、扩展节点数和运行时间。本次完成的是 q1–q4（DFS/BFS/UCS/A*）；Corners/Food/ClosestDot 不在任务范围。Project 2 的重点是多智能体对抗与随机决策：在幽灵参与的 Pacman 环境中实现 Minimax、Alpha-Beta 剪枝、Expectimax 及评价函数；q1 ReflexAgent 未做（任务不要求）。
 
 ## 我做了什么
 
